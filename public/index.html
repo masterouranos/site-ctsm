@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CTSM - Portail Interne</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background-color: #f5f5f5;
+    }
+    h1 {
+      margin-bottom: 40px;
+      color: #184d80;
+    }
+    button {
+      padding: 15px 30px;
+      font-size: 16px;
+      background-color: #184d80;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #143a63;
+    }
+  </style>
+</head>
+<body>
+  <h1>Bienvenue sur le portail CTSM</h1>
+  <a href="https://discord.com/api/oauth2/authorize?client_id=1405541687081570415&redirect_uri=http%3A%2F%2Flocalhost%3A3000%2Foauth%2Fdiscord%2Fcallback&response_type=code&scope=identify">
+    <button>Se connecter avec Discord</button>
+  </a>
+</body>
+</html>
