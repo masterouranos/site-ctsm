@@ -5,37 +5,89 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CTSM - Portail Interne</title>
   <style>
+    /* Reset simple */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
     body {
-      font-family: Arial, sans-serif;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       height: 100vh;
-      background-color: #f5f5f5;
+      background-color: #1E1E2F; /* sombre mais pas noir */
+      color: #FFFFFF;
     }
+
     h1 {
-      margin-bottom: 40px;
-      color: #184d80;
+      margin-bottom: 50px;
+      color: #038EDC;
+      text-align: center;
+      font-size: 2.5rem;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
     }
+
+    a {
+      text-decoration: none;
+    }
+
     button {
-      padding: 15px 30px;
-      font-size: 16px;
-      background-color: #184d80;
-      color: white;
+      padding: 15px 35px;
+      font-size: 18px;
+      background-color: #038EDC;
+      color: #FFFFFF;
       border: none;
-      border-radius: 8px;
+      border-radius: 10px;
       cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
     }
+
     button:hover {
-      background-color: #143a63;
+      background-color: #0277BD;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+    }
+
+    button:active {
+      transform: translateY(0);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+
+    .container {
+      background-color: #2A2A3D; /* blanc cassé sombre / dark mode */
+      padding: 60px 80px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 40px 20px;
+      }
+
+      h1 {
+        font-size: 2rem;
+      }
+
+      button {
+        font-size: 16px;
+        padding: 12px 25px;
+      }
     }
   </style>
 </head>
 <body>
-  <h1>Bienvenue sur le portail CTSM</h1>
-  <a href="https://discord.com/api/oauth2/authorize?client_id=1405541687081570415&redirect_uri=http%3A%2F%2Flocalhost%3A3000%2Foauth%2Fdiscord%2Fcallback&response_type=code&scope=identify">
-    <button>Se connecter avec Discord</button>
-  </a>
+  <div class="container">
+    <h1>Bienvenue sur le portail CTSM</h1>
+    <a href="/login">
+      <button>Se connecter avec Discord</button>
+    </a>
+  </div>
 </body>
 </html>
