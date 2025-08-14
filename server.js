@@ -33,7 +33,7 @@ app.get("/", (req, res) => {
 // Login route - génère le lien Discord OAuth correctement
 app.get("/login", (req, res) => {
   const redirect = encodeURIComponent(`${BASE_URL}/oauth/discord/callback`);
-  const url = `https://discord.com/api/oauth2/authorize?client_id=${process.env.DISCORD_CLIENT_ID}&redirect_uri=${redirect}&response_type=code&scope=identify`;
+  const url = `https://discord.com/oauth2/authorize?client_id=1405541687081570415&response_type=code&redirect_uri=https%3A%2F%2Fsite-ctsm.onrender.com%2Foauth%2Fdiscord%2Fcallback&scope=identify`;
   res.redirect(url);
 });
 
